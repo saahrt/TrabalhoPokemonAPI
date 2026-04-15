@@ -1,20 +1,20 @@
 :root {
-  --background: #f0f0f0;
-  --foreground: #333333;
-  --nintendo-red: #E60012;
-  --poke-yellow: #FFCC00;
-  --poke-blue: #3B4CCA;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --brand-primary: #1e293b;
+  --brand-accent: #38bdf8;
+  --brand-secondary: #475569;
   --card-bg: #ffffff;
-  --card-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  --header-height: 70px;
+  --card-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  --header-height: 64px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #1a1a1a;
-    --foreground: #f0f0f0;
-    --card-bg: #2a2a2a;
-    --card-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    --background: #0f172a;
+    --foreground: #f8fafc;
+    --card-bg: #1e293b;
+    --card-shadow: 0 4px 12px rgba(0,0,0,0.4);
   }
 }
 

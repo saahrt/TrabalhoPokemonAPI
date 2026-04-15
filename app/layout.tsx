@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Nunito } from "next/font/google";
 import "./globals.css";
-import Header from "../components/Header";
+import Navbar from "../components/Navbar";
 
 const nunito = Nunito({
   variable: "--font-nunito",
@@ -10,8 +10,8 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
-  title: "PokeExplorer",
-  description: "Catálogo Interativo de Pokémon",
+  title: "Nexus Pokémon",
+  description: "Base de Dados Centralizada de Pokémon",
 };
 
 export default function RootLayout({
@@ -22,7 +22,7 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className={nunito.variable}>
       <body>
-        <Header />
+        <Navbar />
         <main>{children}</main>
       </body>
     </html>

@@ -20,15 +20,15 @@
 }
 
 .backButton:hover {
-  transform: translateX(-5px);
-  background: var(--poke-yellow);
-  color: #333;
+  transform: translateX(-4px);
+  background: var(--brand-accent);
+  color: #fff;
 }
 
 .detailContainer {
   background: var(--card-bg);
-  border-radius: 24px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
   display: grid;
   grid-template-columns: 1fr 1fr;
   overflow: hidden;
@@ -41,7 +41,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(230,0,18,0.05) 0%, rgba(59,76,202,0.05) 100%);
+  background: linear-gradient(135deg, rgba(56,189,248,0.05) 0%, rgba(30,41,59,0.05) 100%);
   border-right: 1px solid rgba(0,0,0,0.05);
 }
 
@@ -106,7 +106,7 @@
   text-transform: capitalize;
   margin: 0;
   line-height: 1;
-  color: var(--nintendo-red);
+  color: var(--brand-primary);
 }
 
 .specsGrid {
@@ -141,7 +141,7 @@
 .statsSection h3 {
   margin-bottom: 1.5rem;
   font-size: 1.5rem;
-  color: var(--poke-blue);
+  color: var(--brand-secondary);
 }
 
 .statRow {
@@ -173,7 +173,7 @@
 
 .statBarFill {
   height: 100%;
-  background: linear-gradient(90deg, var(--poke-yellow), var(--nintendo-red));
+  background: linear-gradient(90deg, var(--brand-accent), var(--brand-primary));
   border-radius: 5px;
   transition: width 1s ease-out;
 }
@@ -203,7 +203,7 @@
   .specBox { background: rgba(255,255,255,0.05); }
   .statName { color: #aaa; }
   .statBarBg { background: rgba(255,255,255,0.1); }
-  .imageColumn { background: linear-gradient(135deg, rgba(230,0,18,0.1) 0%, rgba(59,76,202,0.1) 100%); }
+  .imageColumn { background: linear-gradient(135deg, rgba(56,189,248,0.07) 0%, rgba(30,41,59,0.07) 100%); }
 }
 
 .errorContainer {
@@ -212,4 +212,4 @@
   background: var(--card-bg);
   border-radius: 20px;
 }
-.errorContainer h2 { color: var(--nintendo-red); margin-bottom: 2rem; }
+.errorContainer h2 { color: var(--brand-primary); margin-bottom: 2rem; }

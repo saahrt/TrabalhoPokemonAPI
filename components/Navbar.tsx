@@ -1,14 +1,13 @@
 import Link from 'next/link';
-import styles from './Header.module.css';
+import styles from './Navbar.module.css';
 
 export default function Header() {
   return (
     <header className={styles.header}>
       <div className={styles.container}>
         <div className={styles.logo}>
-          <div className={styles.pokeballIcon}></div>
           <Link href="/">
-            <h1>Poke<span>Explorer</span></h1>
+            <h1>Nexus<span>Pokémon</span></h1>
           </Link>
         </div>
       </div>

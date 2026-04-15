@@ -6,10 +6,10 @@
   text-align: center;
   margin-bottom: 3rem;
   padding: 2rem;
-  background: white;
-  border-radius: 20px;
+  background: var(--card-bg);
+  border-radius: 12px;
   box-shadow: var(--card-shadow);
-  border-top: 5px solid var(--nintendo-red);
+  border-top: 3px solid var(--brand-accent);
 }
 
 .hero h2 {
@@ -19,7 +19,7 @@
 }
 
 .hero h2 span {
-  color: var(--nintendo-red);
+  color: var(--brand-accent);
 }
 
 .hero p {
@@ -36,10 +36,9 @@
 
 @media (prefers-color-scheme: dark) {
   .hero {
-    background: #222;
-    color: #eee;
+    background: var(--card-bg);
   }
   .hero p {
-    color: #bbb;
+    color: #94a3b8;
   }
 }

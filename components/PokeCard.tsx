@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import styles from './PokemonCard.module.css';
+import styles from './PokeCard.module.css';
 
 interface PokemonCardProps {
   name: string;

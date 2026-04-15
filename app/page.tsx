@@ -1,4 +1,4 @@
-import PokemonCard from '../components/PokemonCard';
+import PokeCard from '../components/PokeCard';
 import Pagination from '../components/Pagination';
 import styles from './page.module.css';
 import { Suspense } from 'react';
@@ -29,14 +29,14 @@ export default async function Home({
   return (
     <div className={styles.container}>
       <div className={styles.hero}>
-        <h2>Bem-vindo à Poke<span>Explorer</span></h2>
-        <p>Explore o vasto mundo dos Pokémon, suas estatísticas, tipos e muito mais!</p>
+        <h2>Bem-vindo ao <span>Nexus Pokémon</span></h2>
+        <p>Acesse dados completos sobre Pokémon, incluindo estatísticas, tipos e muito mais.</p>
       </div>
 
       <Suspense fallback={<Loading />}>
         <div className={styles.grid}>
           {results.map((pokemon: any) => (
-            <PokemonCard 
+            <PokeCard 
               key={pokemon.name} 
               name={pokemon.name} 
               url={pokemon.url} 

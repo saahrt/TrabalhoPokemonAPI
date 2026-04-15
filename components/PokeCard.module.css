@@ -2,19 +2,19 @@
   display: block;
   text-decoration: none;
   background-color: var(--card-bg);
-  border-radius: 16px;
+  border-radius: 12px;
   overflow: hidden;
   box-shadow: var(--card-shadow);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: all 0.25s ease;
   position: relative;
-  border: 2px solid transparent;
+  border: 1px solid rgba(0,0,0,0.05);
   cursor: pointer;
 }
 
 .card:hover {
-  transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
-  border-color: var(--poke-yellow);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  border-color: var(--brand-accent);
 }
 
 .cardInner {
